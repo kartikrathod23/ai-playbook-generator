@@ -116,7 +116,7 @@ export default function HomePage() {
       );
 
       const response = await axios.post(
-        "http://localhost:5000/api/playbook/generate",
+        "https://ai-playbook-generator.onrender.com/api/playbook/generate",
         payload
       );
 
